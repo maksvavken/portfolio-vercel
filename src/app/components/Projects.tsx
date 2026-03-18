@@ -18,7 +18,7 @@ const projects: Project[] = [
     id: 1,
     title: "Website for Hotedršica",
     description: "A comprehensive website for Hotedršica, where all local organisations can post events, share news and more. Each subpart of the website was tailor made for each organisation.",
-    image: "../../../image1.png",
+    image: "/image1.png",
     tags: ["Angular", "TypeScript", "Flask", "PostgreSQL", "DevOps"],
     demo: "https://hotedrsica.si/home"
   },
@@ -26,7 +26,7 @@ const projects: Project[] = [
     id: 2,
     title: "RepoTree",
     description: "A github repository visualization tool",
-    image: "../../../image.png",
+    image: "/image.png",
     tags: ["Angular", "Flask"],
     github: "https://github.com/maksvavken/ioi",
   },
@@ -34,7 +34,7 @@ const projects: Project[] = [
     id: 3,
     title: "Nutrichat demo",
     description: "A simple and short demo of my research work at IJS. RAG system with 30k foods to help you with nutrition.",
-    image: "../../../nutrichat.png",
+    image: "/nutrichat.png",
     tags: ["Angular", "Django", "Postgres", "ChromaDB"],
     demo: "https://nutrichat.wawken.eu/",
     github: "https://ieeexplore.ieee.org/document/11401545"
@@ -43,7 +43,7 @@ const projects: Project[] = [
     id: 4,
     title: "Redesign Hribi.net",
     description: "Proposal of a hribi.net redesign.",
-    image: "../../../hribi.png",
+    image: "/hribi.png",
     tags: ["Angular", "Figma", "HCI"],
     github: "https://github.com/maksvavken/hci2025-project"
   }
